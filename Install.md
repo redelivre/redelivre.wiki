@@ -11,5 +11,9 @@ inside redelivre folder
 Sync submodules with repos and correct branchs
 sh scripts/updatesubs.sh
 
-config wp-config.php (single or mu)
+config wp-config.php (wpmu)
 TODO: Sample
+
+////////////////////append:////////////////
+define('WP_ALLOW_MULTISITE', true);
+Or follow: http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_subfolders
