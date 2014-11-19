@@ -1,8 +1,8 @@
 Para participar do desenvolvimento da Rede Livre deve-se montar um servidor local e instalar as ferramentas necessárias.
 
 Requeriments:  
-1) Same of Wordpress: Apache + PHP + Mysql  
-2) GNU/Linux for scripts to work  
+1) Servidor com sistema operacional GNU/Linux. Recomendável Debian  
+2) Servidor web com banco de dados para rodar o WordPress: Apache + PHP + Mysql  
 3) Git, for clonning and so one  
 
 git clone [redelivre url]
