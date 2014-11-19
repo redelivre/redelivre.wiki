@@ -1,4 +1,5 @@
-Para participar do desenvolvimento da Rede Livre deve-se montar um servidor local e instalar as ferramentas necessárias.
+A Rede Livre é uma plataforma web desenvolvida no WordPress.   
+Para participar do desenvolvimento da Rede Livre é necessário montar um servidor local e instalar os softwares requeridos.
 
 Requeriments:  
 1) Servidor com sistema operacional GNU/Linux. Recomendável Debian  
