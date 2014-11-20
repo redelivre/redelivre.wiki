@@ -14,6 +14,6 @@ sh scripts/updatesubs.sh
 config wp-config.php (wpmu)  
 TODO: Sample
 
-////////////////////append:////////////////
-define('WP_ALLOW_MULTISITE', true);
-Or follow: http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_subfolders
+////////////////////append:////////////////  
+define('WP_ALLOW_MULTISITE', true);  
+Or follow: http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_subfolders  
