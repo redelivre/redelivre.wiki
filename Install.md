@@ -7,7 +7,7 @@ Requeriments:
 
 git clone [redelivre url]
 
-inside redelivre folder
+inside redelivre folder:  
 Sync submodules with repos and correct branchs
 sh scripts/updatesubs.sh
 
