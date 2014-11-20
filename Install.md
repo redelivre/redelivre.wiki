@@ -16,4 +16,6 @@ TODO: Sample
 
 ////////////////////append:////////////////  
 define('WP_ALLOW_MULTISITE', true);  
-Or follow: http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_subfolders  
+
+and follow:  
+http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_subfolders  
