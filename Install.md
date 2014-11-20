@@ -8,10 +8,10 @@ Requeriments:
 git clone [redelivre url]
 
 inside redelivre folder:  
-Sync submodules with repos and correct branchs
+Sync submodules with repos and correct branchs  
 sh scripts/updatesubs.sh
 
-config wp-config.php (wpmu)
+config wp-config.php (wpmu)  
 TODO: Sample
 
 ////////////////////append:////////////////
