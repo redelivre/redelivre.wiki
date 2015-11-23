@@ -2,10 +2,10 @@ A Rede Livre é uma plataforma web desenvolvida no WordPress.
 Para participar do desenvolvimento da Rede Livre é necessário montar um servidor local e instalar os softwares requeridos.
 
 Requeriments:  
-1) Instalar e configurar um servidor LAMP: Linux + Apache + Mysql + PHP   
-2) Instalar o git, for clonning and so one  
+1) Instalar e configurar um servidor LAMP: Linux + Apache + Mysql + PHP5 (recommended mods: gd, pdo, mysql, curl)
+2) Instalar o git, for cloning and so one  
 
-git clone [redelivre url]
+git clone https://github.com/redelivre/redelivre.git
 
 inside redelivre folder:  
 Sync submodules with repos and correct branchs  
