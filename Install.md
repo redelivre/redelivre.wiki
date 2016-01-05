@@ -86,18 +86,8 @@ config wp-config.php (wpmu)
 	 */
 	define('WP_DEBUG', true); // Debug
 
-	/* Isto é tudo, pode parar de editar! :) */
-
-	/** Caminho absoluto para o diretório WordPress. */
-	if ( !defined('ABSPATH') )
-		define('ABSPATH', dirname(__FILE__) . '/');
-	
-	/** Configura as variáveis do WordPress e arquivos inclusos. */
-	require_once(ABSPATH . 'wp-settings.php');
-
 	/** RedeLivre
 	define('DOMAIN_CURRENT_SITE', 'redelivre.localhost' );
-	define('WP_ALLOW_MULTISITE', true);
 	define( 'MULTISITE', true );
 	define( 'SUBDOMAIN_INSTALL', true );
 	$base = '/';
@@ -114,6 +104,15 @@ config wp-config.php (wpmu)
 
 	////////////////////append:////////////////  
 	define('WP_ALLOW_MULTISITE', true);
+	/* Isto é tudo, pode parar de editar! :) */
+
+	/** Caminho absoluto para o diretório WordPress. */
+	if ( !defined('ABSPATH') )
+		define('ABSPATH', dirname(__FILE__) . '/');
+	
+	/** Configura as variáveis do WordPress e arquivos inclusos. */
+	require_once(ABSPATH . 'wp-settings.php');
+
 
 and follow:  
 http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_subfolders  
