@@ -102,7 +102,7 @@ http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_sub
 
 # Segundo, depois da instalação da rede:
 
-<?php
+	<?php
 	/** 
 	 * As configurações básicas do WordPress.
 	 *
