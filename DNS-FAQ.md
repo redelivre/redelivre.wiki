@@ -8,6 +8,7 @@ primeiro o foo.com.br tem que apontar para #redelivre, 2 maneira normalmente usa
 que normalmente é gerenciado pelo registro.br, nele você cadastra o master e o slave para ns1.redelivre.org.br e ns2.redelivre.org.br
 
 2) caso vc tenha acesso ao servidor de DNS já existente, basta criar entradas CNAME para redelivre.org.br
+
 PS: Migração de DNS para #redelivre com e-mail: A #redelivre não tem serviço de e-mail, ao migrar o seu domínio para #redelivre, se ele tiver um serviço de e-mail (@foo.com.br),
 a configuração tem q ser informada antes da migração, para que os servidores de DNS da redelivre possam ser adequados e apontar corretamente
 
