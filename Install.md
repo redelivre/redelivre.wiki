@@ -11,6 +11,8 @@ inside redelivre folder:
 Sync submodules with repos and correct branchs  
 sh scripts/updatesubs.sh
 
+**PS: a #RedeLivre devido a algumas melhorias de gestão feitas no WordPress (mu-plugins e não core) e alguns plugins suporta somente o uso no formato subdomínio**
+
 # O primeiro exemplo de wp-config.php (wpmu), para instalar a rede
 
 	<?php
@@ -189,7 +191,7 @@ http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_sub
 	 */
 	define('NOBLOGREDIRECT', 'http://redelivre.localhost');
 
-	/** FIM RedeLivre
+	/** FIM RedeLivre */
 
 	////////////////////append:////////////////  
 	define('WP_ALLOW_MULTISITE', true);
