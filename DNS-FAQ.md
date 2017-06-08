@@ -15,10 +15,9 @@ a configuração tem q ser informada antes da migração, para que os servidores
 Configurando o seu site:
 
 1. Acesse o painel, e vá em ferramentas->Domain Mapping ou adicione a URL do site #redelivre /wp-admin/tools.php?page=domainmapping,
-no nosso exemplo: http://foo.com.br/wp-admin/tools.php?page=domainmapping
+no nosso exemplo: http://foo.redelivre.org.br/wp-admin/tools.php?page=domainmapping
 
-2. Adicione o domínio, certificando que não tem espaços, barras ou http://, tem que ser para o nosso exemplo foo.com.br,
-cuidado NÃO pode ser "http://foo.com.br" ou "foo.com.br/" ou " foo.com.br" ou "foo.com.br "
+2. Adicione o domínio, **certificando que não tem espaços, barras ou http://**, tem que ser para o nosso exemplo foo.com.br, **cuidado NÃO pode ser "http://foo.com.br" ou "foo.com.br/" ou " foo.com.br" ou "foo.com.br "**
 Dica, não marque a caixa "Primary domain for this blog" até que vc tenha certeza que o site foo.com.br está abrindo o foo.redelivre.com.br, pois se vc marcar,
 vai peder acesso até que esteja apontando, lembrando que DNS tem tempo de propagação que pode ser configurado 1s a até 2 dias, mas normalmente leva entorno de 15min a 2 horas
 
@@ -32,7 +31,7 @@ P1) Posso apontar abacaxi.foo.com.br para um site da #redelivre?
 R1) Sim, basta no DNS do foo.com.br configurar um CNAME de abacaxi.foo.com.br para redelivre.org.br, caso o DNS esteja na redelivre, pedir configuração prévia
 
 
-P2) Posso apontas foo.com.br/abacaxi para um site da #redelivre?
+P2) Posso apontar foo.com.br/abacaxi para um site da #redelivre?
 
 R2) Não, a não ser q seja um redirecionamento
 
@@ -40,3 +39,6 @@ R2) Não, a não ser q seja um redirecionamento
 P3) Marquei "Primary domain for this blog" e o DNS não estava certo ainda, o que eu faço?
 
 R3) Pedir ajuda a um superadmin, se você for um superadmin, acesse o painel da rede->Configurações->Domains (/wp-admin/network/settings.php?page=dm_domains_admin), ache o seu domínio (foo.com.br) e exclua
+
+Qualquer dúvida fica o nosso e-mail, trocar " at " por @ e " dot " por ".":
+(contato at redelivre dot org dot br)
