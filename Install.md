@@ -191,6 +191,8 @@ http://codex.wordpress.org/Create_A_Network#Switching_between_subdomains_and_sub
 	 */
 	define('NOBLOGREDIRECT', 'http://redelivre.localhost');
 
+	define( 'SUNRISE', 'on' );
+
 	/** FIM RedeLivre */
 
 	////////////////////append:////////////////  
