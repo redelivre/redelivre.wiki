@@ -7,7 +7,7 @@ primeiro o foo.com.br tem que apontar para #redelivre, 2 maneira normalmente usa
 1) DNS da #redelivre: você pede o cadastro (contato at redelivre dot org dot br) e então incluímos em nossos servidores de DNS o seu domínio e então é só configurar o DNS raiz/registro do seu domínio,
 que normalmente é gerenciado pelo registro.br, nele você cadastra o master e o slave para ns1.redelivre.org.br e ns2.redelivre.org.br
 
-2) caso vc tenha acesso ao servidor de DNS já existente, basta criar entradas CNAME para redelivre.org.br
+2) caso vc tenha acesso ao servidor de DNS já existente, basta criar entradas CNAME para a.redelivre.org.br
 
 PS: Migração de DNS para #redelivre com e-mail: A #redelivre não tem serviço de e-mail, ao migrar o seu domínio para #redelivre, se ele tiver um serviço de e-mail (@foo.com.br),
 a configuração tem q ser informada antes da migração, para que os servidores de DNS da redelivre possam ser adequados e apontar corretamente
@@ -28,7 +28,7 @@ FAQ:
 
 P1) Posso apontar abacaxi.foo.com.br para um site da #redelivre?
 
-R1) Sim, basta no DNS do foo.com.br configurar um CNAME de abacaxi.foo.com.br para redelivre.org.br, caso o DNS esteja na redelivre, pedir configuração prévia
+R1) Sim, basta no DNS do foo.com.br configurar um CNAME de abacaxi.foo.com.br para a.redelivre.org.br, caso o DNS esteja na redelivre, pedir configuração prévia
 
 
 P2) Posso apontar foo.com.br/abacaxi para um site da #redelivre?
